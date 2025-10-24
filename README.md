@@ -78,7 +78,7 @@ _(See sample visuals below)_
 
 ---
 
-## Power BI Dashboard Preview
+## Power BI Dashboard Preview (Have to rectify the x-axes :) 
 
 ![Restaurant Demand Forecast Dashboard](restaurant_demand_forecasting/assets/forecast_dashboard.png)
 
